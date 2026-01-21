@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Photography</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Capturing Moments</h2>
+        <p>Professional Photography</p>
+        <button onclick="document.getElementById('gallery-section').scrollIntoView()">View Gallery</button>
+    </div>
+</section>
+<section id="gallery-section">
+    <h2>Photography Categories</h2>
+    <div class="category-gallery" id="categoryGallery"></div>
+</section>
+
+<section id="photo-section" style="display:none;">
+    <h2 id="categoryTitle"></h2>
+    <div class="gallery" id="photoGallery"></div>
+</section>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
